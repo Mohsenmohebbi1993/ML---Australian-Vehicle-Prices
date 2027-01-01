@@ -32,3 +32,9 @@ The Australian Vehicle Prices dataset contains approximately 36,000 records and 
 
 The dataset presents challenges such as missing values, high-cardinality categorical variables, and outliers. Addressing these issues through preprocessing is an important part of preparing the data before training machine-learning models.
 
+---
+
+## 1. Read dataset and Basic Analysis 
+
+Overview of data types, missing value distributions, and structural anomalies across all dataset columns prior to preprocessing.
+
